@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doha Farma | Teklif Al</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <video autoplay loop muted playsinline class="bg-video">
+        <source src="../video.mp4" type="video/mp4">
+    </video>
+
+    <header id="main-header" class="header">
+        <div class="header-overlay"></div>
+        <div class="container">
+            <div class="navbar" id="navbar-container">
+                
+                <div class="logo-wrapper">
+                    <img id="logo" class="logo-img" src="../images/DohaFarmaLOGO.png" alt="Doha Farma Prime">
+                </div>
+
+                <nav class="desktop-nav">
+                    <a href="../" class="nav-link">Ana Sayfa</a>
+                    <a href="../company/" class="nav-link">Kurumsal</a>
+                    <a href="../services/" class="nav-link">Hizmetler</a>
+                    <a href="../contact/" class="nav-link">İletişim</a>
+                </nav>
+
+                <div class="offer-btn-wrapper">
+                    <a href="../offer/" class="btn-primary">Teklif Al</a>
+                </div>
+
+                <div class="mobile-menu-toggle">
+                    <button id="mobile-menu-btn" class="icon-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <div id="mobile-menu" class="mobile-menu">
+        <button id="close-menu-btn" class="close-menu-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+        </button>
+        <a href="../" class="mobile-nav-link">Ana Sayfa</a>
+        <a href="../company/" class="mobile-nav-link">Kurumsal</a>
+        <a href="../services/" class="mobile-nav-link">Hizmetler</a>
+        <a href="../contact/" class="mobile-nav-link">İletişim</a>
+        <a href="../offer/" class="btn-primary mobile-btn">Teklif Al</a>
+    </div>
+
+    <main class="main-content"> 
+
+        <section class="offer-hero">
+            <div class="container text-center">
+                <h1 class="hero-title offer-title">
+                    PROJENİ HAYATA <br>
+                    GEÇİRMEYE <span>1 ADIM YAKINSIN!</span>
+                </h1>
+                
+                <p class="offer-subtitle">
+                    Yeni bir marka yaratmak, mevcut üretiminizi tesislerimize taşımak veya kapasitenizi artırmak için uzman satış mühendislerimizle iletişime geçin.
+                </p>
+            </div>
+        </section>
+
+        <section class="offer-form-section">
+            <div class="container form-container">
+                
+                <div id="form-wrapper" class="form-wrapper active-form">
+                    
+                    <div class="form-header-box">
+                        <h2>ÜRETİM TEKLİF FORMU</h2>
+                    </div>
+
+                    <form id="offer-form" action="#" method="POST" class="custom-form">
+                        <div class="form-grid">
+                            
+                            <div class="input-group">
+                                <label for="fullname">AD-SOYAD</label>
+                                <input type="text" id="fullname" name="fullname" required placeholder="...">
+                            </div>
+
+                            <div class="input-group">
+                                <label for="company">FİRMA ADI / MARKA</label>
+                                <input type="text" id="company" name="company" required placeholder="...">
+                            </div>
+
+                            <div class="input-group">
+                                <label for="email">E-POSTA</label>
+                                <input type="email" id="email" name="email" required placeholder="...">
+                            </div>
+
+                            <div class="input-group">
+                                <label for="service_scope">HİZMET KAPSAMI</label>
+                                <select id="service_scope" name="service_scope" required>
+                                    <option value="" disabled selected class="option-dark">Lütfen seçiniz...</option>
+                                    <option value="fason" class="option-dark">Fason Üretim</option>
+                                    <option value="arge" class="option-dark">Ar-Ge & Formülasyon</option>
+                                    <option value="anahtar_teslim" class="option-dark">Anahtar Teslim Proje</option>
+                                </select>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="phone">TEL</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="...">
+                            </div>
+
+                            <div class="input-group">
+                                <label for="product_form">ÜRÜN FORMU</label>
+                                <select id="product_form" name="product_form" required>
+                                    <option value="" disabled selected class="option-dark">Lütfen seçiniz...</option>
+                                    <option value="kapsul" class="option-dark">Kapsül</option>
+                                    <option value="tablet" class="option-dark">Tablet</option>
+                                    <option value="sase" class="option-dark">Şase</option>
+                                    <option value="sivi" class="option-dark">Sıvı / Şurup</option>
+                                </select>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="quantity">SİPARİŞ ADEDİ</label>
+                                <input type="number" id="quantity" name="quantity" required placeholder="..." min="1">
+                            </div>
+
+                            <div class="input-group">
+                                <label for="target_market">HEDEF PAZAR (ÜLKE)</label>
+                                <select id="target_market" name="target_market" required>
+                                    <option value="" disabled selected class="option-dark">Lütfen seçiniz...</option>
+                                    <option value="turkiye" class="option-dark">Türkiye</option>
+                                    <option value="avrupa" class="option-dark">Avrupa Birliği</option>
+                                    <option value="ortadogu" class="option-dark">Ortadoğu</option>
+                                    <option value="diger" class="option-dark">Diğer</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="input-group w-full mt-6">
+                            <label for="details">PROJE DETAYLARI</label>
+                            <textarea id="details" name="details" rows="5" placeholder="..."></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <label class="checkbox-group group">
+                                <div class="checkbox-wrapper">
+                                    <input type="checkbox" id="kvkk" name="kvkk" required>
+                                    <div class="checkbox-custom">
+                                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <span class="checkbox-text">
+                                    <a href="#">KVKK</a> okudum, onaylıyorum.
+                                </span>
+                            </label>
+
+                            <button type="submit" class="btn-submit">
+                                GÖNDER
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <div id="success-wrapper" class="success-wrapper">
+                    <div class="success-badge">
+                        GÖNDERİLDİ ✓
+                    </div>
+                    
+                    <div class="success-message-box">
+                        <p>
+                            DOHA Farma Prime tercih ettiğiniz için teşekkür ederiz. Uzman ekibimizin incelemesi sonucunda en kısa sürede tarafınıza dönüş sağlanacaktır.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="../images/DohaFarmaLOGO.png" alt="Doha Farma" class="footer-logo">
+                    <p>GMP standartlarında yüksek kaliteli takviye edici gıda üretimi ile markanızı geleceğe taşıyoruz.</p>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>İLETİŞİM</h4>
+                    <ul>
+                        <li class="contact-item group">
+                            <span class="contact-text">info@dohafarma.com</span>
+                            <div class="contact-icon">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            </div>
+                        </li>
+                        <li class="contact-item group">
+                            <span class="contact-text">+90 (507) 815 42 65</span>
+                            <div class="contact-icon">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            </div>
+                        </li>
+                        <li class="contact-item group item-address">
+                            <span class="contact-text">Bağlıca, Merkez Cd. No:3 B, 06790 Etimesgut/Ankara</span>
+                            <div class="contact-icon">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 DOHA FARMA PRIME. TÜM HAKLARI SAKLIDIR.</p>
+                <div class="footer-links">
+                    <a href="#">KVKK</a>
+                    <a href="#">ÇEREZ POLİTİKASI</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

@@ -61,23 +61,24 @@ document.addEventListener('DOMContentLoaded', () => {
     const handleSubmit = async (event) => {
         event.preventDefault();
 
-        // DİKKAT: Ana domain değil, oluşturduğumuz API endpointi!
         const BACKEND_URL = "https://pafow.vercel.app/api/contact";
 
         const formData = new FormData(event.target);
+        formData.append("platform", "doha-farma");
+        const message = Object.fromEntries(formData.entries());
         const data = Object.fromEntries(formData.entries());
+        console.log(data)
+
 
         try {
-            // Form submit butonunu disable et ki kullanıcı art arda basamasın
             const submitBtn = event.target.querySelector('button[type="submit"]');
             submitBtn.disabled = true;
             submitBtn.textContent = "GÖNDERİLİYOR...";
 
-            console.log(data)
 
             const response = await fetch(BACKEND_URL, {
                 method: 'POST',
-                headers: { // 'header' yazmıştın, doğrusu 'headers'
+                headers: {
                     'Content-Type': 'application/json',
                 },
                 body: JSON.stringify(data)
@@ -89,7 +90,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const result = await response.json();
 
-            // Başarılı senaryo: Formu gizle, success mesajını göster
             document.getElementById('form-wrapper').classList.remove('active-form');
             document.getElementById('success-wrapper').classList.add('active');
 
@@ -97,13 +97,11 @@ document.addEventListener('DOMContentLoaded', () => {
             console.error("Ağ Hatası:", error);
             alert("Gönderim sırasında bir hata oluştu. Lütfen tekrar deneyin.");
         } finally {
-            // Butonu eski haline getir
             const submitBtn = event.target.querySelector('button[type="submit"]');
             submitBtn.disabled = false;
             submitBtn.textContent = "GÖNDER";
         }
     }
 
-    // Event listener'ı forma bağlamayı unutma
     document.getElementById('offer-form').addEventListener('submit', handleSubmit);
 });
